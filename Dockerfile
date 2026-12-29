@@ -17,7 +17,7 @@ RUN mvn clean package -DskipTests -q
 # ================================
 # Runtime stage
 # ================================
-FROM eclipse-temurin:21-jdk-alpine AS runtime
+FROM eclipse-temurin:25-jdk-alpine AS runtime
 WORKDIR /app
 
 # Install dependencies for health checks and debugging
