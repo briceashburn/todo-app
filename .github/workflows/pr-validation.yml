@@ -1,0 +1,29 @@
+name: PR Validation
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - name: Verify Maven project
+        run: ./mvnw --batch-mode verify
+      - name: Build backend container
+        run: docker build --tag todo-app-backend:ci .
+      - name: Build frontend container
+        run: docker build --file src/ui/Dockerfile --tag todo-app-frontend:ci src/ui
