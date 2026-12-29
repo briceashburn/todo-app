@@ -3,7 +3,7 @@
 # ================================
 
 # Build stage
-FROM node:23-alpine AS build
+FROM node:26-alpine AS build
 WORKDIR /app
 
 # Copy dependency files first for better layer caching
