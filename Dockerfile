@@ -3,7 +3,7 @@
 # ================================
 
 # Build stage
-FROM maven:3.9.6-eclipse-temurin-21 AS build
+FROM maven:3.10.2-eclipse-temurin-27 AS build
 WORKDIR /app
 
 # Copy dependency files first for better layer caching
