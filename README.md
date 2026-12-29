@@ -17,7 +17,7 @@ A modern, full-stack task management application built with Spring Boot (backend
 ### Backend
 
 - **Java 21**
-- **Spring Boot 3.5.0**
+- **Spring Boot 4.2.1**
 - **Spring Security** with JWT authentication
 - **Spring Data JPA** with Hibernate
 - **PostgreSQL** database
@@ -26,8 +26,8 @@ A modern, full-stack task management application built with Spring Boot (backend
 
 ### Frontend
 
-- **React 19.1.0**
-- **React Router DOM 7.6.2**
+- **React 19.3.1**
+- **React Router DOM 7.18.8**
 - **Modern CSS** with responsive design
 - **Drag & Drop API** for Kanban functionality
 
@@ -121,7 +121,7 @@ The application expects a PostgreSQL database with the following default configu
 # Development
 spring.datasource.url=jdbc:postgresql://localhost:5432/dev
 spring.datasource.username=devappuser
-spring.datasource.password=devbrice
+spring.datasource.password=your_local_password
 
 # Docker
 spring.datasource.url=jdbc:postgresql://host.docker.internal:5432/dev
